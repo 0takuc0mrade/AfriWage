@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowUpRight, Copy, LayoutDashboard, Settings, Wallet, Waves } from 'lucide-react';
+import { ArrowUpRight, Copy, LayoutDashboard, Settings, Upload, Wallet, Waves } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { type ReactNode, useState } from 'react';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
@@ -23,6 +23,7 @@ export function DashboardShell({ title, description, children, actions }: Dashbo
   const navItems = [
     { href: '/dashboard' as const, label: t('overview'), icon: LayoutDashboard },
     { href: '/send' as const, label: t('sendPayment'), icon: ArrowUpRight },
+    { href: '/batch' as const, label: t('batchPayments'), icon: Upload },
     { href: '/transactions' as const, label: t('transactions'), icon: Waves },
     { href: '/wallet' as const, label: t('wallet'), icon: Wallet },
     { href: '/settings' as const, label: t('settings'), icon: Settings },
